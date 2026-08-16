@@ -1,0 +1,18 @@
+import pandas as pd
+import numpy as np
+data=pd.read_csv("demo_form.csv")
+print(data)
+print('\n Understanding th data:')
+print(data.head(5))
+print(data.tail(5))
+print(type(data))
+print(data.columns)
+print('\n data quality check:')
+print(data.duplicated())
+print(data.isnull().sum())
+print(data.nunique)
+print(data.info())
+print('\ data description :')
+print(data.describe())
+print("\n Correlation Analysis:")
+print(data['Session_Feedback'].corr(data['Willing_to_participate_in_Hackathon']))
