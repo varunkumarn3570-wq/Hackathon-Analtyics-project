@@ -1,8 +1,8 @@
 
 
-# 🏆 Hackathon Analytics — Real-World College Data Project
+#Hackathon Analytics — Real-World College Data Project
 
-## 📌 Overview
+## Overview
 
 A real-world **Data Analytics project** developed using original college hackathon datasets to analyze participation, engagement, performance, progression, participant experience, and improvement opportunities.
 
@@ -14,7 +14,7 @@ The goal was to transform raw event data into actionable insights that can help 
 
 ---
 
-## 🎯 Objectives
+##  Objectives
 
 - Analyze department and year-wise participation
 - Understand willingness and reasons for non-participation
@@ -25,9 +25,9 @@ The goal was to transform raw event data into actionable insights that can help 
 
 ---
 
-## 📊 Project Structure
+##  Project Structure
 
-### 🟦 Phase 1 — BEFORE
+###  Phase 1 — BEFORE
 
 - Department participation
 - Year-wise participation
@@ -36,7 +36,7 @@ The goal was to transform raw event data into actionable insights that can help 
 - Support requirements
 - Demo-session feedback
 
-### 🟨 Phase 2 — DURING
+###  Phase 2 — DURING
 
 - Actual participation
 - Round progression
@@ -44,7 +44,7 @@ The goal was to transform raw event data into actionable insights that can help 
 - Topic performance
 - Department performance
 
-### 🟩 Phase 3 — AFTER
+###  Phase 3 — AFTER
 
 - Final results
 - Department performance
@@ -54,7 +54,7 @@ The goal was to transform raw event data into actionable insights that can help 
 
 ---
 
-## 📈 Key Phase 1 KPIs
+##  Key Phase 1 KPIs
 
 | Metric | Result |
 |---|---:|
@@ -68,7 +68,7 @@ The goal was to transform raw event data into actionable insights that can help 
 | 4th Year | **2** |
 | Willing to Participate | **56** |
 
-### 🔍 Initial Insights
+###  Initial Insights
 
 - **ECE** had the highest representation with **38 of 58 responses**.
 - **3rd-year students** formed the largest year group with **32 responses**.
@@ -76,7 +76,7 @@ The goal was to transform raw event data into actionable insights that can help 
 
 ---
 
-## 🔄 Analytics Workflow
+## Analytics Workflow
 
 ```text
 Original College Data
@@ -98,7 +98,7 @@ Insights & Recommendations
 
 ---
 
-🛠️ Tech Stack
+ Tech Stack
 
 SQL — Data querying and KPI calculations
 
@@ -116,7 +116,7 @@ Excel / Google Forms — Data collection and preparation
 
 ---
 
-💡 Business Value
+ Business Value
 
 This project demonstrates how real institutional data can be transformed into actionable insights for:
 
@@ -136,7 +136,7 @@ Supporting data-driven event planning
 
 ---
 
-⭐ Why This Project Matters
+ Why This Project Matters
 
 Unlike a typical practice project, this analysis uses original college/hackathon data and addresses a real organizational problem.
 
@@ -147,7 +147,7 @@ Raw Data → SQL → Python EDA → KPIs → Power BI → Insights → Recommend
 
 ---
 
-🚀 Future Scope
+ Future Scope
 
 Automated data collection and refresh
 
@@ -165,7 +165,7 @@ Centralized college event analytics platform
 
 ---
 
-👨‍💻 Author
+ Author
 
 Varun
 
